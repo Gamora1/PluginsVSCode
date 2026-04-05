@@ -17,13 +17,13 @@
   1. Python (ms-python.python-2026.5.2026032701@linux-x64) - база для всей работы с Python-кодом;
   2. Python Debugger (ms-python.debugpy-2026.3.2026032701) - отладка тестов, пошаговое выполнение и проверка состояния элементов;
   ! Можно дополнительно установить:
-  1. Python Test Explorer (LittleFoxTeam.vscode-python-test-adapter-0.8.2) — запуск и отладка тестов через удобный интерфейс, интеграция с unittest/pytest;
-  2. Python Path (mgesbert.python-path-0.0.14) — автодополнение путей к файлам (например, при указании путей к драйверам или тестовым данным);
+  1. Python Test Explorer (LittleFoxTeam.vscode-python-test-adapter-0.8.2) - запуск и отладка тестов через удобный интерфейс, интеграция с unittest/pytest;
+  2. Python Path (mgesbert.python-path-0.0.14) - автодополнение путей к файлам (например, при указании путей к драйверам или тестовым данным);
   
 Для веб-разработки Vue (JS):
   1. Vue.js (Vue.volar-3.2.6) - это официальное языковое расширение для Vue 3 (и частично Vue 2), обеспечивающее автодополнение, проверку типов, навигацию по компонентам и отладку шаблонов внутри .vue файлов.
   ЛИБО (НА ВЫБОР)
-  1. Vue.js Extension Pack (mubaidr.vuejs-extension-pack-3.0.0) — ээто сборник расширений для VS Code, предназначенный для быстрого старта разработки на Vue.js. Он избавляет от необходимости искать и устанавливать инструменты по отдельности (включает Volar, Vite, Vitest, ESLint, Prettier, Tailwind CSS IntelliSense и др.).
+  1. Vue.js Extension Pack (mubaidr.vuejs-extension-pack-3.0.0) - это сборник расширений для VS Code, предназначенный для быстрого старта разработки на Vue.js. Он избавляет от необходимости искать и устанавливать инструменты по отдельности (включает Volar, Vite, Vitest, ESLint, Prettier, Tailwind CSS IntelliSense и др.).
   
 УСТАНОВКА:
 1. Открыть VSCode -> Расширения -> ... -> Установить Vsix -> Выбрать файл и дождаться установки.
