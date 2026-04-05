@@ -1,6 +1,7 @@
 # ПЛАГИНЫ для VSCode в формате .vsix (для РЕД ОС)
 
 СПИСОК (архив):
+
 Для сервера и настолки API&WPF (C#):
   1. C# (ms-dotnettools.csharp-2.133.5@linux-x64) - базовое расширение от Microsoft для поддержки C#: подсветка, IntelliSense, отладка, работа с проектами .csproj/.sln;
   2. C# Dev Kit (ms-dotnettools.csdevkit-3.10.14@linux-x64) - добавляет обозреватель решений, встроенное тестирование, управление NuGet и рефакторинг как в Visual Studio;
